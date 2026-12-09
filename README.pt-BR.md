@@ -9,7 +9,9 @@
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)](https://docs.docker.com/compose/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 
-Um assistente de e-mail em **LangGraph**: lê a caixa de entrada, prepara o texto e só envia depois da confirmação. **FastAPI** (`api/`), interface de chat em **Next.js** (`web/`) e **PostgreSQL**, orquestrados com **Docker Compose** e publicados na **DigitalOcean App Platform**.
+Quem responde e-mail o dia inteiro lê a caixa, redige e envia. Um assistente que dispara o SMTP assim que o texto fica pronto pode errar destinatário ou corpo, sem uma etapa em que a pessoa pare o envio.
+
+Um assistente em **LangGraph** lê a caixa e monta o rascunho. O SMTP do Gmail só dispara depois que o cartão de revisão é confirmado. **FastAPI** (`api/`), interface de chat em **Next.js** (`web/`) e **PostgreSQL** sobem com **Docker Compose** e na **DigitalOcean App Platform**.
 
 [Visão geral](#visão-geral) • [Recursos](#recursos) • [Arquitetura](#arquitetura) • [Passeio](#passeio) • [Como rodar](#como-rodar) • [Avaliação](#avaliação) • [API](#api) • [Deploy](#deploy) • [Estrutura do projeto](#estrutura-do-projeto) • [Problemas comuns](#problemas-comuns)
 
