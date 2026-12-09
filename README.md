@@ -9,7 +9,9 @@
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)](https://docs.docker.com/compose/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 
-A **LangGraph** email assistant: it reads the inbox, drafts mail, and sends only after you confirm. **FastAPI** (`api/`), a **Next.js** chat UI (`web/`), and **PostgreSQL**, orchestrated with **Docker Compose** and deployed on **DigitalOcean App Platform**.
+Someone who answers mail all day reads the inbox, writes the reply, and sends it. An assistant that fires SMTP as soon as the draft is ready can get the recipient or the body wrong, with no step where a person stops the send.
+
+A **LangGraph** assistant reads the inbox and prepares the draft. Gmail SMTP runs only after that review card is confirmed. **FastAPI** (`api/`), a **Next.js** chat UI (`web/`), and **PostgreSQL** run with **Docker Compose** and on **DigitalOcean App Platform**.
 
 [Overview](#overview) • [Features](#features) • [Architecture](#architecture) • [Walkthrough](#walkthrough) • [Getting started](#getting-started) • [Evaluation](#evaluation) • [API](#api) • [Deploy](#deploy) • [Project structure](#project-structure) • [Troubleshooting](#troubleshooting)
 
